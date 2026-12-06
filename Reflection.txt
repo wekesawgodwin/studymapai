@@ -1,0 +1,10 @@
+StudyMap AI — Website Design Reflection
+Amandeep Amandeep
+
+I designed StudyMap AI to communicate my capstone project on inclusive, artificial intelligence-supported education in Canada. The website translates research on digital inequality into a practical learning concept, demonstrating how emerging technologies could help students understand complex information and study independently.
+
+My visual design combines navy blue, royal blue, teal and light backgrounds to establish a consistent identity. Clear headings, readable typography, balanced layouts and generous white space create a visual hierarchy that guides visitors through the content. Original illustrations and a connectivity chart communicate information visually without relying on heavy external media. These choices support simplicity, consistency, readability and usability.
+
+I organized the website into five pages with a shared navigation menu and responsive layouts for different screen sizes. Keyboard-accessible controls, alternative text and clear feedback support accessibility. The interactive learning demonstration uses structured JavaScript data to present explanations, contextual examples and recall questions, allowing visitors to experience the proposed learning process without connecting to an actual AI system.
+
+The resources page demonstrates digital curation by selecting, categorizing and contextualizing academic research from my capstone bibliography. Search and filtering help visitors locate relevant evidence. The Canadian case study connects these design choices to connectivity barriers and educational access. Overall, the website illustrates the future of digital media through responsible personalization, while recognizing the importance of privacy, accuracy, human oversight and inclusive design.
